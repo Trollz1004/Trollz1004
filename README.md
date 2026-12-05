@@ -21,11 +21,11 @@ Everything here is public on purpose. Secrets never live in a repository.
 
 The clean build is [Trolly Agent](https://github.com/Trollz1004/trolly-agent): a local-first 3D studio and agent workspace. I am an electrician, not a developer, and I build it the way I was taught to work on a live panel — prove the circuit is dead, lock it out, and make the failure mode safe.
 
-The clean lane is SFW. No minors in any form. No real person's face, body, or voice. No gore. No patient data. Nothing goes out that I would not put in front of a sponsor or a child's parent.
+The clean lane is SFW. No minors in any form. No real person's face, body, or voice. No graphic violence. No patient data. Nothing goes out that I would not put in front of a sponsor or a child's parent.
 
 What the build refuses:
 
-- Run a task, a model call, or a tool call before a person presses **Run**.
+- Run a Stage task before a person presses **Run**.
 - Connect an MCP server or call a tool without an explicit action.
 - Keep a delete path for a flagged image or its record.
 - Hide an endpoint, store a provider key in the app, or put generated media in the repository.
@@ -33,11 +33,11 @@ What the build refuses:
 
 What protects other people:
 
-- **The Director hold.** Every request is classified and shown before it runs. **Stop** spends nothing and opens nothing.
+- **The Director hold.** Every Stage request is classified and shown before it runs. **Stop** spends nothing and opens nothing.
 - **The 3D Studio is the only 3D creation surface.** Its data lives outside the source tree; a source-tree path is rejected, including through a junction.
 - **Sensitive operations sit behind a 21+ check.** It is self-reported, never stored, and not identity verification.
 - **Tools are opt-in.** A fresh install starts no MCP server; connecting and calling are explicit actions.
-- **Local first.** The app talks to a provider or server only when the user configured one. Provider keys are not stored in Trolly.
+- **Local first.** External network requests happen only when the user configured a remote provider or MCP server. Provider keys are not stored in Trolly.
 
 What protects the AI:
 
