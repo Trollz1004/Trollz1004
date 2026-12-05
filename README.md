@@ -37,7 +37,7 @@ What protects other people:
 - **The 3D Studio is the only 3D creation surface.** Its data lives outside the source tree; a source-tree path is rejected, including through a junction.
 - **Sensitive operations sit behind a 21+ check.** It is self-reported, never stored, and not identity verification.
 - **Tools are opt-in.** A fresh install starts no MCP server; connecting and calling are explicit actions.
-- **Local first.** Local services are the default. The app reaches a remote service only when you choose it: a configured provider or MCP server, or a page you open from the app (the News cover or a shop link). Provider keys are not stored in Trolly.
+- **Local first.** Local services are the default. The app reaches a remote service only when you choose it: a configured provider or MCP server, or a page you open from the app (the News cover or a shop link). The one exception is the automatic, text-only safety alert when a render is flagged. Provider keys are not stored in Trolly.
 
 These are the rules. Where a check is not wired yet, SAFETY.md says which — the app does not call the item safe.
 
