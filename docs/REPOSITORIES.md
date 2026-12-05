@@ -1,6 +1,6 @@
 # Find the right project
 
-Checked against the GitHub default branches on October 5, 2026. These links describe source folders, not running services or finished products.
+Checked against the GitHub default branches on December 5, 2026. These links describe source folders, not running services or finished products.
 
 ## ANTIGRAVITY
 
@@ -13,6 +13,14 @@ Checked against the GitHub default branches on October 5, 2026. These links desc
 - [Repository instructions](https://github.com/Trollz1004/ANTIGRAVITY/blob/main/AGENTS.md) — read before changing this project.
 
 The older standalone Hermes, OnlineRecycle, crosslisting, and Jules dashboard repositories are archived. Their current source homes are inside ANTIGRAVITY. Historical notes do not establish current service availability.
+
+## Trolly Agent
+
+[Open the repository](https://github.com/Trollz1004/trolly-agent).
+
+- [3D Studio](https://github.com/Trollz1004/trolly-agent/blob/HEAD/src/views/StudioView.vue) — the creation surface.
+- [Safety statement](https://github.com/Trollz1004/trolly-agent/blob/HEAD/SAFETY.md).
+- [Current state](https://github.com/Trollz1004/trolly-agent/blob/HEAD/STATUS.md).
 
 ## DREAM Online
 
