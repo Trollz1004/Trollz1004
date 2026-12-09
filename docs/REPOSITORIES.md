@@ -26,7 +26,7 @@ The older standalone Hermes, OnlineRecycle, crosslisting, and Jules dashboard re
 
 [Open the repository](https://github.com/Trollz1004/dream-online).
 
-- [Playable slice](https://github.com/Trollz1004/dream-online/tree/main/game/godot/DreamSlice).
+- [Engine source](https://github.com/Trollz1004/dream-online/tree/main/src/engine).
 - [Server prototypes](https://github.com/Trollz1004/dream-online/tree/main/game/server).
 - [Design and technical documents](https://github.com/Trollz1004/dream-online/tree/main/docs).
 - [Current state](https://github.com/Trollz1004/dream-online/blob/main/STATE.md).

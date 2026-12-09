@@ -1,3 +1,5 @@
+# CLAUDE's N Joshua's
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Trollz1004/ANTIGRAVITY/main/assets/teamclaudeforlife-meme.jpg" alt="Me reviewing code written by Claude before pushing it to prod - #TeamClaudeForLife" width="520" />
 </p>
@@ -13,7 +15,7 @@
 
 Joshua Coleman is a self-taught electrician who builds software products with Claude.
 
-ANTIGRAVITY holds Mission Control and the product domains youandinotai.com, ai-solutions.store, and onlinerecycle.net. DREAM Online, DREAM Engine, and Misses Trollz have their own project repositories.
+ANTIGRAVITY holds Mission Control and the product domains youandinotai.com and onlinerecycle.net. DREAM Online, DREAM Engine, and Misses Trollz have their own project repositories.
 
 Everything here is public on purpose. Secrets never live in a repository.
 
